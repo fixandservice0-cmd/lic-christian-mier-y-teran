@@ -1,0 +1,41 @@
+{
+  "configurado": false,
+  "titulo": "Lic.",
+  "nombre": "Christian Carlos Mier y Terán Santana",
+  "especialidad": "Abogado penalista",
+  "lema": "Defensa penal desde la primera llamada hasta la resolución de tu caso.",
+  "acerca": "Atiendo asuntos penales de forma directa y confidencial. En la primera cita revisamos tu situación, los plazos que corren y los pasos a seguir.",
+  "cedula": "",
+  "foto": "",
+  "telefono": "",
+  "whatsapp": "",
+  "correo": "",
+  "direccion": "",
+  "mapa": "",
+  "redes": { "facebook": "", "instagram": "", "tiktok": "", "linkedin": "", "x": "", "youtube": "", "web": "" },
+  "banco": { "mostrar": true, "banco": "", "titular": "", "cuenta": "", "clabe": "", "tarjeta": "", "nota": "" },
+  "servicios": [
+    { "nombre": "Detenciones y urgencias", "descripcion": "Asistencia ante el Ministerio Público desde el momento de la detención." },
+    { "nombre": "Defensa en audiencias", "descripcion": "Representación en audiencia inicial, etapa intermedia y juicio oral." },
+    { "nombre": "Carpetas de investigación", "descripcion": "Revisión de la carpeta, entrevistas y aportación de datos de prueba." },
+    { "nombre": "Amparo en materia penal", "descripcion": "Contra órdenes de aprehensión, vinculación a proceso y otros actos de autoridad." },
+    { "nombre": "Asesoría a víctimas", "descripcion": "Denuncias, querellas y reparación del daño." },
+    { "nombre": "Acuerdos y salidas alternas", "descripcion": "Acuerdos reparatorios, suspensión condicional y procedimiento abreviado." }
+  ],
+  "derechos": [
+    { "fraccion": "I", "titulo": "Presunción de inocencia", "texto": "Eres inocente mientras un juez no declare lo contrario en una sentencia." },
+    { "fraccion": "II", "titulo": "Guardar silencio", "texto": "Puedes no declarar y eso no se usa en tu contra. Una confesión sin tu defensor no tiene valor probatorio." },
+    { "fraccion": "III", "titulo": "Saber de qué te acusan", "texto": "Deben informarte los hechos que te imputan y los derechos que te asisten, desde la detención." },
+    { "fraccion": "VIII", "titulo": "Tener un abogado", "texto": "Puedes elegirlo libremente, incluso desde el momento de la detención. Si no nombras uno, te asignan un defensor público." }
+  ],
+  "horario": {
+    "1": { "abierto": true, "de": "09:00", "a": "18:00" },
+    "2": { "abierto": true, "de": "09:00", "a": "18:00" },
+    "3": { "abierto": true, "de": "09:00", "a": "18:00" },
+    "4": { "abierto": true, "de": "09:00", "a": "18:00" },
+    "5": { "abierto": true, "de": "09:00", "a": "18:00" },
+    "6": { "abierto": false, "de": "09:00", "a": "14:00" },
+    "0": { "abierto": false, "de": "09:00", "a": "14:00" }
+  },
+  "citas": { "activo": true, "duracion": 60, "anticipacion": 2, "dias": 21, "bloqueadas": ["2026-12-25", "2027-01-01"], "agendaUrl": "" }
+}
